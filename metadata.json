@@ -1,0 +1,6 @@
+{
+  "name": "A Barbearia",
+  "description": "Site institucional e agendamento para A Barbearia - 3 unidades em Recife (Jardim São Paulo e Torre).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
